@@ -1,15 +1,6 @@
-<p align="left">
-<img width=15% src="https://vialab.tech/img/vialab-logo-text.png" alt=“VIA-Lab” />
-<i>Time Series Visual Analytics Project From VIA Lab at UC Davis </i>
-</p>
-
 # Speak to Draw
 
 **Speak to Draw** is a multimodal visual analytics system for intuitive time-series querying and exploration.
-
-## License
-
-[The MIT License](https://github.com/via-cs/speak-to-draw/blob/main/LICENSE)
 
 ## Prerequisites
 
@@ -25,7 +16,7 @@ Make sure you have installed all of the following prerequisites on your developm
 Download the repository
 
 ```bash
-$ git clone https://github.com/via-cs/speak-to-draw
+$ git clone url
 ```
 
 Install Prerequisites
