@@ -1,3 +1,12 @@
+<p align="left">
+<img width=15% src="" alt="" />
+<i>Time Series Visual Analytics Project</i>
+</p>
+
+## License
+
+
+
 # Speak to Draw
 
 **Speak to Draw** is a multimodal visual analytics system for intuitive time-series querying and exploration.
@@ -16,7 +25,7 @@ Make sure you have installed all of the following prerequisites on your developm
 Download the repository
 
 ```bash
-$ git clone url
+$ git clone [github repo]
 ```
 
 Install Prerequisites
@@ -35,6 +44,11 @@ $ npm install
 ```
 
 To avoid version conflicts and dependency issues, we have locked the versions of all packages and their dependencies in `package-lock.json`. The execution of the `npm install` command will, by default, install all packages using exactly the same versions specified in the `package-lock.json`.
+
+Edit and put OpenAI API Key in 
+```
+backend\config.py
+```
 
 ### Running Your Application
 
